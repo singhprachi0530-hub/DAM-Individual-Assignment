@@ -1,0 +1,21 @@
+Variable,Description,Type
+CustomerID,Unique customer identifier,Integer
+Churn,Customer churn flag (0 retained 1 churned),Binary integer
+Tenure,Tenure of customer in organization,Numeric
+PreferredLoginDevice,Preferred login device,Categorical
+CityTier,City tier grouping,Ordinal categorical
+WarehouseToHome,Distance from warehouse to home,Numeric
+PreferredPaymentMode,Preferred payment method,Categorical
+Gender,Gender label as provided,Categorical
+HourSpendOnApp,Hours spent on app,Numeric
+NumberOfDeviceRegistered,Number of devices registered,Integer
+PreferedOrderCat,Preferred order category (original spelling),Categorical
+SatisfactionScore,Customer satisfaction score,Ordinal numeric
+MaritalStatus,Marital status,Categorical
+NumberOfAddress,Number of addresses registered,Integer
+Complain,Complaint flag (0 no complaint 1 complaint),Binary integer
+OrderAmountHikeFromlastYear,Order amount increase from previous year,Numeric
+CouponUsed,Number of coupons used,Numeric
+OrderCount,Number of orders,Numeric (analysis outcome)
+DaySinceLastOrder,Days since last order,Numeric
+CashbackAmount,Cashback amount,Numeric
